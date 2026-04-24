@@ -2,3 +2,4 @@
 Изменение 1 в file1
 Изменение в main для file1
 Новая функция: добавил строку в file1.txt
+Изменение в ветке conflict-branch для file1.txt
